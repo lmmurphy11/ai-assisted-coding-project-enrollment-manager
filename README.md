@@ -1,40 +1,45 @@
 # ai-assisted-coding-project-enrollment-manager
 
-# Steps to setup streamlit
+A simple enrollment manager project with a Streamlit UI.
 
+## Streamlit setup
 
-## Mac
+### macOS
 
+```bash
+cd ai-assisted-coding-project-enrollment-manager
 python3 -m venv .venv
-
 source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
 
-Press Cmd + Shift + P.
+### Windows
 
-    Run Python: Select Interpreter.
-
-    Choose interpreter that includes .venv.
-
-python -m pip install --upgrade pip 
-
-python -m pip install streamlit 
-
-python -m pip show streamlit
-
-## Windows
-
+```powershell
+cd ai-assisted-coding-project-enrollment-manager
 py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
 
-..venv\Scripts\Activate.ps1
+### VS Code
 
-Press Cmd + Shift + P. 2. 
+1. Press `Cmd + Shift + P` (macOS) or `Ctrl + Shift + P` (Windows).
+2. Run `Python: Select Interpreter`.
+3. Choose the interpreter inside `.venv`.
 
-Run Python: Select Interpreter. 3. 
+## Run the Streamlit app
 
-Choose interpreter that includes .venv.
+```bash
+streamlit run streamlit_app.py
+```
 
-python -m pip install --upgrade pip 
+Then open the local URL printed by Streamlit in your browser.
 
-python -m pip install streamlit 
+## Notes
 
-python -m pip show streamlit
+- `requirements.txt` already includes `streamlit`.
+- The app seeds the local SQLite database automatically.
+- Use the sidebar button to export the enrollment snapshot to `student_enrollment_snapshot.json`.
